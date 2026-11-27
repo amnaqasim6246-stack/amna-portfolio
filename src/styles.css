@@ -147,7 +147,7 @@ html.has-cursor, html.has-cursor a, html.has-cursor button { cursor: none; }
 .hero-visual { position: relative; z-index: 1; display: flex; justify-content: center; }
 .portrait { position: relative; width: min(100%, 440px); }
 .portrait-arch {
-  position: relative; aspect-ratio: 520 / 640; border-radius: 999px 999px 28px 28px; overflow: hidden;
+  position: relative; aspect-ratio: 640 / 788; border-radius: 999px 999px 28px 28px; overflow: hidden;
   background: linear-gradient(180deg, #EEE8E3 0%, #E3DEDA 100%);
   box-shadow: 0 40px 80px -40px rgba(142, 71, 82, .45), 0 0 0 10px rgba(255, 252, 248, .7);
 }

@@ -126,7 +126,7 @@ function Hero({ ready }) {
       <motion.div className="hero-visual" initial={{ opacity: 0, scale: 0.94 }} animate={ready ? { opacity: 1, scale: 1 } : {}} transition={{ duration: 1.3, ease, delay: d + 0.15 }}>
         <motion.div className="portrait" style={{ y: photoY }}>
           <div className="portrait-arch">
-            <img src={`${import.meta.env.BASE_URL}amna.webp`} alt="Portrait of Amna Qasim" width="520" height="640" fetchpriority="high" />
+            <img src={`${import.meta.env.BASE_URL}amna.webp`} alt="Portrait of Amna Qasim" width="640" height="788" fetchpriority="high" />
           </div>
           <div className="portrait-outline" aria-hidden="true" />
           <div className="badge-spin" aria-hidden="true">
