@@ -1,7 +1,7 @@
 const base = import.meta.env.BASE_URL
 
 export const links = {
-  email: 'amnaqasim6246@gmail.com',
+  email: 'amnaqasim@digitalzalmi.com',
   linkedin: 'https://www.linkedin.com/in/amna-qasim-74a747452/',
   github: 'https://github.com/amnaqasim6246-stack',
 }
@@ -65,7 +65,7 @@ export const projects = [
 export const timeline = [
   {
     when: 'Aug 2026 — Present',
-    title: 'Full Stack Web Developer Intern',
+    title: 'Full Stack Web Developer',
     org: 'Digital Zalmi (SMC-Private) Limited',
     place: 'Charsadda · On-site',
     text: 'Building and shipping client websites, including Slice by Prima, a live restaurant website with a menu, promotions and an owner admin panel.',

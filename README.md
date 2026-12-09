@@ -30,6 +30,6 @@ The contents of `dist/` are published to the `gh-pages` branch, which GitHub Pag
 
 ## Contact
 
-- Email: [amnaqasim6246@gmail.com](mailto:amnaqasim6246@gmail.com)
+- Email: [amnaqasim@digitalzalmi.com](mailto:amnaqasim@digitalzalmi.com)
 - LinkedIn: [Amna Qasim](https://www.linkedin.com/in/amna-qasim-74a747452/)
 - GitHub: [amnaqasim6246-stack](https://github.com/amnaqasim6246-stack)

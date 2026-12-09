@@ -138,7 +138,7 @@ function Hero({ ready }) {
           </div>
           <motion.div className="float-card fc-1" animate={{ y: [0, -8, 0] }} transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}>
             <span className="fc-label">Currently</span>
-            <strong>Intern @ Digital Zalmi</strong>
+            <strong>Full Stack Web Developer @ Digital Zalmi</strong>
           </motion.div>
           <motion.div className="float-card fc-2" animate={{ y: [0, 8, 0] }} transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut', delay: 0.8 }}>
             <span className="fc-dot" />
@@ -184,7 +184,7 @@ function About() {
       <div className="about-grid">
         <Reveal className="about-text">
           <p className="lead">
-            I'm Amna, a full stack web developer from Charsadda, Pakistan. I'm in my 5th semester of a BS in Computer Science and work as a Full Stack Web Developer Intern at Digital Zalmi.
+            I'm Amna, a full stack web developer from Charsadda, Pakistan. I'm in my 5th semester of a BS in Computer Science and work as a Full Stack Web Developer at Digital Zalmi.
           </p>
           <p>
             I take projects from idea to launch: planning the structure, building the front end and back end, and testing every screen before it goes live. I use modern AI tools such as Cursor and Claude to move faster, while the architecture, code review and final quality checks stay in my hands.
