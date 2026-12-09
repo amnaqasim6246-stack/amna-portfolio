@@ -257,7 +257,7 @@ function ProjectCard({ p, i }) {
           <Magnetic strength={0.25}><a href={p.live} target="_blank" rel="noopener noreferrer" className="btn btn-small">Live site <Arrow size={16} /></a></Magnetic>
           {p.code
             ? <Magnetic strength={0.25}><a href={p.code} target="_blank" rel="noopener noreferrer" className="btn btn-small btn-ghost">Code <Arrow size={16} /></a></Magnetic>
-            : <span className="note">Client project · code private</span>}
+            : p.note !== '' && <span className="note">{p.note ?? 'Client project · code private'}</span>}
         </div>
       </div>
     </motion.article>

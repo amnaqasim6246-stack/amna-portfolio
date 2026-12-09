@@ -39,6 +39,18 @@ export const projects = [
     tone: 'rose',
   },
   {
+    name: 'AYREQS',
+    kind: 'E-commerce store',
+    year: '2026',
+    text: 'A Shopify store selling beauty, style and home essentials to shoppers in the UAE and Saudi Arabia. The homepage has a slideshow, a shop-by-category section and product rows for trending products, best sellers and new arrivals, with prices in AED and an English/Arabic language switch.',
+    stack: ['Shopify', 'Category browsing', 'English & Arabic', 'Cart'],
+    image: 'ayerqs.webp',
+    live: 'https://ayerqs.shop/',
+    code: null,
+    note: '',
+    tone: 'sand',
+  },
+  {
     name: 'Ember & Olive',
     kind: 'Restaurant website',
     year: '2026',
